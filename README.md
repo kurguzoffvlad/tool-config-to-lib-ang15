@@ -43,7 +43,7 @@ npm install tool-config-to-lib-ang15
 
 ```
 tool-config-to-lib-ang15/
-├── config.token.ts                     # InjectionToken + интерфейс IConfigToLib
+├── config.injectiontoken.ts                     # InjectionToken + интерфейс IConfigToLib
 ├── tool-config-to-lib-ang15.module.ts  # NgModule с forRoot(config)
 ├── tool-config-to-lib-ang15.service.ts # сервис, читающий конфиг
 └── tool-config-to-lib-ang15.component.ts # компонент библиотеки
@@ -117,7 +117,7 @@ export class MyComponent {
 ## Интерфейс конфигурации
 
 ```ts
-// config.token.ts
+// config.injectiontoken.ts
 export interface IConfigToLib {
 	apiUrl: string;
 

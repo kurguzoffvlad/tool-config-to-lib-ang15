@@ -1,6 +1,6 @@
 import { ModuleWithProviders, NgModule } from '@angular/core';
 
-import { IConfigToLib, LIB_CONFIG } from "./config.token";
+import { IConfigToLib, LIB_CONFIG } from "./config.injectiontoken";
 
 
 @NgModule({

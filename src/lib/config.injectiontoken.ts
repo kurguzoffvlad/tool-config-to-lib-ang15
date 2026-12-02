@@ -1,4 +1,4 @@
-// lib/config.token.ts
+// lib/config.injectiontoken.ts
 import { InjectionToken } from '@angular/core';
 
 export interface IConfigToLib {
